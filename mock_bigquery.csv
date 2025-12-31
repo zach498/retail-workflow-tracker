@@ -1,0 +1,101 @@
+Article Code,Description,Vendor,Vendor No,Universe,Category,SubCat,Segment,RP Type,Indent/Local,Stores Ranged,DCs Ranged,Act ROS,Production Lead Time,POL,Category Assistant,Category Manager,Merch Planner,Merch Manager,Supply Planner,Supply Manager,Sales Planner
+1000,Dummy Article 1000,Acme Corp,V-10,Garden,Garden Cat,Garden Sub,Value,RP,Local,175,4,1.84,7,Mumbai,Amaraa,Nova,Kai,Luna,Julian,Fern,River
+1001,Dummy Article 1001,Global Imp,V-44,Home,Home Cat,Home Sub,Premium,RP,Local,174,4,0.23,7,Local DC,Amaraa,Willow,Catherine,Mateo,Orion,Alessandro,River
+1002,Dummy Article 1002,Global Imp,V-30,Electronics,Electronics Cat,Electronics Sub,Value,RP,Indent,176,4,1.29,7,Mumbai,Arlo,Theodore,Catherine,Arthur,Soren,Alessandro,Saffron
+1003,Dummy Article 1003,Test 1,V-99,Home,Home Cat,Home Sub,Premium,RP,Local,170,4,0.71,6,Shanghai,Amaraa,Kenji,Kai,Luna,Zuri,Alessandro,Saffron
+1004,Dummy Article 1004,Global Imp,V-23,Clothing,Clothing Cat,Clothing Sub,Premium,RP,Local,173,4,0.46,8,Ho Chi Minh,Elizabeth,Theodore,Freya,Mateo,Orion,Alessandro,River
+1005,Dummy Article 1005,Global Imp,V-83,Garden,Garden Cat,Garden Sub,Core,RP,Local,174,4,1.77,10,Local DC,Arlo,Kenji,Freya,Arthur,Zuri,Mila,William
+1006,Dummy Article 1006,Zeta Mfg,V-42,Garden,Garden Cat,Garden Sub,Value,RP,Indent,177,4,0.77,6,Ho Chi Minh,Amaraa,Kenji,Jasper,Eliana,Julian,Alessandro,Saffron
+1007,Dummy Article 1007,Alpha Sourcing,V-51,Clothing,Clothing Cat,Clothing Sub,Core,RP,Local,177,4,1.32,5,Ho Chi Minh,Elizabeth,Kenji,Catherine,Mateo,Orion,Margaret,River
+1008,Dummy Article 1008,Alpha Sourcing,V-48,Play,Play Cat,Play Sub,Core,RP,Indent,152,4,0.94,8,Mumbai,Elizabeth,Nova,Freya,Mateo,Soren,Mila,William
+1009,Dummy Article 1009,Alpha Sourcing,V-61,Garden,Garden Cat,Garden Sub,Core,RP,Local,178,4,0.54,4,Mumbai,Rowan,Willow,Jasper,Arthur,Julian,Mila,River
+1010,Dummy Article 1010,Global Imp,V-99,Home,Home Cat,Home Sub,Premium,RP,Local,175,4,0.98,4,Ho Chi Minh,Arlo,Theodore,Catherine,Luna,Orion,Mila,William
+1011,Dummy Article 1011,Global Imp,V-99,Play,Play Cat,Play Sub,Value,RP,Indent,171,4,0.8,13,Shanghai,Amaraa,Willow,Freya,Luna,Julian,Margaret,River
+1012,Dummy Article 1012,Global Imp,V-42,Electronics,Electronics Cat,Electronics Sub,Premium,RP,Indent,173,2,0.45,7,Mumbai,Arlo,Nova,Kai,Luna,Orion,Mila,Ezra
+1013,Dummy Article 1013,Test 1,V-99,Garden,Garden Cat,Garden Sub,Premium,RP,Local,45,4,1.59,14,Shanghai,Rowan,Kenji,Freya,Eliana,Orion,Alessandro,William
+1014,Dummy Article 1014,Test 1,V-72,Electronics,Electronics Cat,Electronics Sub,Premium,RP,Local,172,4,1.2,5,Ho Chi Minh,Elizabeth,Kenji,Jasper,Luna,Orion,Fern,Ezra
+1015,Dummy Article 1015,Global Imp,V-42,Garden,Garden Cat,Garden Sub,Premium,RP,Local,173,4,0.39,11,Local DC,Amaraa,Nova,Kai,Mateo,Zuri,Mila,William
+1016,Dummy Article 1016,Acme Corp,V-50,Play,Play Cat,Play Sub,Premium,RP,Indent,174,4,1.64,5,Local DC,Elizabeth,Nova,Kai,Arthur,Soren,Margaret,Saffron
+1017,Dummy Article 1017,Alpha Sourcing,V-27,Clothing,Clothing Cat,Clothing Sub,Value,RP,Local,170,4,0.41,10,Mumbai,Arlo,Nova,Jasper,Mateo,Soren,Fern,Ezra
+1018,Dummy Article 1018,Global Imp,V-59,Electronics,Electronics Cat,Electronics Sub,Core,RP,Local,112,3,1.23,13,Ho Chi Minh,Amaraa,Theodore,Kai,Arthur,Soren,Mila,Ezra
+1019,Dummy Article 1019,Acme Corp,V-38,Garden,Garden Cat,Garden Sub,Premium,RP,Indent,175,4,0.25,9,Mumbai,Arlo,Nova,Catherine,Arthur,Zuri,Alessandro,Ezra
+1020,Dummy Article 1020,Zeta Mfg,V-37,Clothing,Clothing Cat,Clothing Sub,Core,RP,Indent,170,4,1.86,5,Ho Chi Minh,Rowan,Kenji,Catherine,Eliana,Zuri,Mila,Saffron
+1021,Dummy Article 1021,Global Imp,V-23,Clothing,Clothing Cat,Clothing Sub,Core,RP,Local,177,4,0.53,10,Local DC,Rowan,Willow,Catherine,Luna,Soren,Margaret,Ezra
+1022,Dummy Article 1022,Global Imp,V-93,Play,Play Cat,Play Sub,Premium,RP,Indent,177,4,0.28,5,Ho Chi Minh,Amaraa,Nova,Catherine,Luna,Soren,Mila,Ezra
+1023,Dummy Article 1023,Global Imp,V-98,Home,Home Cat,Home Sub,Core,RP,Local,175,4,0.16,5,Ho Chi Minh,Arlo,Kenji,Catherine,Arthur,Julian,Margaret,River
+1024,Dummy Article 1024,Global Imp,V-64,Home,Home Cat,Home Sub,Value,RP,Local,170,4,1.69,13,Mumbai,Rowan,Theodore,Jasper,Luna,Julian,Mila,Saffron
+1025,Dummy Article 1025,Alpha Sourcing,V-70,Home,Home Cat,Home Sub,Core,RP,Indent,176,4,1.17,8,Ho Chi Minh,Elizabeth,Theodore,Catherine,Arthur,Julian,Alessandro,Ezra
+1026,Dummy Article 1026,Global Imp,V-93,Clothing,Clothing Cat,Clothing Sub,Core,RP,Local,170,0,1.36,6,Shanghai,Elizabeth,Nova,Freya,Luna,Julian,Alessandro,Saffron
+1027,Dummy Article 1027,Global Imp,V-61,Home,Home Cat,Home Sub,Value,RP,Indent,178,4,1.16,6,Mumbai,Arlo,Nova,Catherine,Eliana,Orion,Mila,William
+1028,Dummy Article 1028,Global Imp,V-40,Clothing,Clothing Cat,Clothing Sub,Core,RP,Indent,171,4,1.19,5,Local DC,Amaraa,Willow,Catherine,Mateo,Soren,Mila,River
+1029,Dummy Article 1029,Alpha Sourcing,V-98,Home,Home Cat,Home Sub,Value,RP,Local,174,4,0.79,7,Shanghai,Amaraa,Willow,Freya,Mateo,Soren,Mila,Ezra
+1030,Dummy Article 1030,Test 1,V-15,Clothing,Clothing Cat,Clothing Sub,Core,RP,Indent,172,4,1.35,10,Local DC,Arlo,Willow,Jasper,Mateo,Soren,Mila,Saffron
+1031,Dummy Article 1031,Acme Corp,V-37,Play,Play Cat,Play Sub,Core,RP,Indent,172,4,1.08,12,Ho Chi Minh,Elizabeth,Kenji,Jasper,Eliana,Orion,Margaret,Saffron
+1032,Dummy Article 1032,Acme Corp,V-76,Play,Play Cat,Play Sub,Core,RP,Indent,172,4,0.75,9,Mumbai,Rowan,Kenji,Catherine,Mateo,Zuri,Mila,Saffron
+1033,Dummy Article 1033,Global Imp,V-13,Play,Play Cat,Play Sub,Premium,RP,Local,174,4,1.56,14,Local DC,Rowan,Kenji,Catherine,Luna,Soren,Margaret,William
+1034,Dummy Article 1034,Zeta Mfg,V-11,Home,Home Cat,Home Sub,Value,RP,Local,171,4,0.45,12,Mumbai,Elizabeth,Nova,Freya,Mateo,Orion,Margaret,William
+1035,Dummy Article 1035,Global Imp,V-86,Electronics,Electronics Cat,Electronics Sub,Value,RP,Local,83,4,1.9,10,Local DC,Arlo,Willow,Freya,Luna,Julian,Alessandro,Ezra
+1036,Dummy Article 1036,Test 1,V-52,Garden,Garden Cat,Garden Sub,Value,RP,Local,177,4,0.33,12,Ho Chi Minh,Rowan,Nova,Kai,Arthur,Julian,Alessandro,Ezra
+1037,Dummy Article 1037,Alpha Sourcing,V-85,Clothing,Clothing Cat,Clothing Sub,Value,RP,Indent,176,4,1.46,13,Shanghai,Elizabeth,Willow,Jasper,Luna,Zuri,Margaret,River
+1038,Dummy Article 1038,Alpha Sourcing,V-77,Play,Play Cat,Play Sub,Value,RP,Indent,175,4,0.46,8,Mumbai,Arlo,Willow,Kai,Mateo,Orion,Mila,Ezra
+1039,Dummy Article 1039,Test 1,V-74,Electronics,Electronics Cat,Electronics Sub,Value,RP,Local,174,4,0.48,8,Ho Chi Minh,Rowan,Theodore,Kai,Mateo,Julian,Fern,River
+1040,Dummy Article 1040,Acme Corp,V-85,Home,Home Cat,Home Sub,Core,RP,Local,173,0,0.48,12,Ho Chi Minh,Elizabeth,Willow,Catherine,Eliana,Orion,Mila,Ezra
+1041,Dummy Article 1041,Alpha Sourcing,V-46,Electronics,Electronics Cat,Electronics Sub,Value,RP,Indent,170,4,1.99,14,Mumbai,Amaraa,Kenji,Kai,Arthur,Soren,Alessandro,William
+1042,Dummy Article 1042,Test 1,V-19,Garden,Garden Cat,Garden Sub,Value,RP,Local,174,4,0.25,6,Local DC,Arlo,Theodore,Catherine,Arthur,Soren,Margaret,Ezra
+1043,Dummy Article 1043,Zeta Mfg,V-52,Play,Play Cat,Play Sub,Core,RP,Local,173,4,1.44,11,Ho Chi Minh,Arlo,Kenji,Kai,Mateo,Zuri,Fern,Saffron
+1044,Dummy Article 1044,Global Imp,V-42,Garden,Garden Cat,Garden Sub,Premium,RP,Indent,172,4,0.87,5,Local DC,Amaraa,Kenji,Catherine,Mateo,Orion,Fern,Saffron
+1045,Dummy Article 1045,Acme Corp,V-43,Electronics,Electronics Cat,Electronics Sub,Value,RP,Indent,176,4,1.23,10,Mumbai,Rowan,Willow,Freya,Mateo,Zuri,Fern,William
+1046,Dummy Article 1046,Global Imp,V-42,Play,Play Cat,Play Sub,Premium,RP,Indent,172,4,0.45,9,Local DC,Arlo,Willow,Jasper,Eliana,Soren,Mila,River
+1047,Dummy Article 1047,Zeta Mfg,V-12,Home,Home Cat,Home Sub,Core,RP,Local,171,4,1.86,5,Ho Chi Minh,Rowan,Nova,Catherine,Arthur,Julian,Margaret,Ezra
+1048,Dummy Article 1048,Global Imp,V-54,Clothing,Clothing Cat,Clothing Sub,Value,RP,Indent,178,4,0.7,11,Ho Chi Minh,Amaraa,Theodore,Kai,Luna,Orion,Mila,Ezra
+1049,Dummy Article 1049,Alpha Sourcing,V-99,Garden,Garden Cat,Garden Sub,Premium,RP,Indent,177,4,0.88,12,Shanghai,Elizabeth,Nova,Jasper,Arthur,Julian,Mila,Ezra
+1050,Dummy Article 1050,Zeta Mfg,V-53,Garden,Garden Cat,Garden Sub,Premium,RP,Indent,174,4,0.77,7,Mumbai,Rowan,Willow,Kai,Eliana,Julian,Mila,River
+1051,Dummy Article 1051,Alpha Sourcing,V-95,Home,Home Cat,Home Sub,Core,RP,Local,173,4,0.76,10,Mumbai,Amaraa,Nova,Freya,Mateo,Soren,Margaret,Saffron
+1052,Dummy Article 1052,Test 1,V-57,Play,Play Cat,Play Sub,Core,RP,Indent,86,4,0.28,10,Mumbai,Elizabeth,Nova,Jasper,Arthur,Zuri,Margaret,River
+1053,Dummy Article 1053,Zeta Mfg,V-26,Clothing,Clothing Cat,Clothing Sub,Value,RP,Indent,170,4,1.18,4,Mumbai,Rowan,Kenji,Jasper,Mateo,Julian,Alessandro,Saffron
+1054,Dummy Article 1054,Test 1,V-56,Garden,Garden Cat,Garden Sub,Value,RP,Local,177,4,1.11,5,Local DC,Rowan,Nova,Freya,Eliana,Zuri,Alessandro,Ezra
+1055,Dummy Article 1055,Test 1,V-62,Garden,Garden Cat,Garden Sub,Value,RP,Indent,177,4,1.58,12,Mumbai,Rowan,Nova,Kai,Arthur,Zuri,Mila,Saffron
+1056,Dummy Article 1056,Acme Corp,V-66,Garden,Garden Cat,Garden Sub,Core,RP,Local,171,2,1.02,9,Shanghai,Arlo,Kenji,Jasper,Arthur,Soren,Margaret,Ezra
+1057,Dummy Article 1057,Global Imp,V-51,Play,Play Cat,Play Sub,Value,RP,Local,170,4,0.96,6,Local DC,Rowan,Nova,Freya,Luna,Julian,Margaret,Ezra
+1058,Dummy Article 1058,Acme Corp,V-58,Clothing,Clothing Cat,Clothing Sub,Value,RP,Local,175,4,1.85,12,Local DC,Elizabeth,Willow,Kai,Mateo,Zuri,Mila,Saffron
+1059,Dummy Article 1059,Alpha Sourcing,V-84,Garden,Garden Cat,Garden Sub,Premium,RP,Indent,29,4,0.44,4,Mumbai,Elizabeth,Nova,Catherine,Eliana,Zuri,Mila,Saffron
+1060,Dummy Article 1060,Zeta Mfg,V-50,Garden,Garden Cat,Garden Sub,Premium,RP,Local,171,4,0.22,5,Local DC,Arlo,Kenji,Kai,Eliana,Zuri,Margaret,Ezra
+1061,Dummy Article 1061,Test 1,V-12,Electronics,Electronics Cat,Electronics Sub,Core,RP,Indent,177,4,0.18,7,Shanghai,Rowan,Theodore,Freya,Eliana,Zuri,Mila,River
+1062,Dummy Article 1062,Test 1,V-28,Play,Play Cat,Play Sub,Value,RP,Local,176,1,0.11,5,Shanghai,Amaraa,Theodore,Catherine,Eliana,Julian,Fern,River
+1063,Dummy Article 1063,Alpha Sourcing,V-23,Home,Home Cat,Home Sub,Value,RP,Local,172,2,0.75,10,Mumbai,Elizabeth,Kenji,Jasper,Arthur,Soren,Mila,William
+1064,Dummy Article 1064,Zeta Mfg,V-46,Play,Play Cat,Play Sub,Core,RP,Local,177,4,0.87,8,Local DC,Elizabeth,Willow,Catherine,Mateo,Orion,Margaret,William
+1065,Dummy Article 1065,Alpha Sourcing,V-80,Garden,Garden Cat,Garden Sub,Core,RP,Local,177,4,1.94,5,Ho Chi Minh,Amaraa,Willow,Jasper,Mateo,Orion,Margaret,William
+1066,Dummy Article 1066,Test 1,V-10,Play,Play Cat,Play Sub,Core,RP,Local,172,4,1.91,4,Mumbai,Elizabeth,Nova,Catherine,Eliana,Soren,Fern,William
+1067,Dummy Article 1067,Alpha Sourcing,V-73,Garden,Garden Cat,Garden Sub,Core,RP,Indent,173,4,1.72,5,Local DC,Rowan,Willow,Catherine,Arthur,Orion,Margaret,Saffron
+1068,Dummy Article 1068,Zeta Mfg,V-68,Home,Home Cat,Home Sub,Core,RP,Indent,178,4,1.92,9,Local DC,Amaraa,Kenji,Jasper,Luna,Orion,Margaret,Saffron
+1069,Dummy Article 1069,Zeta Mfg,V-86,Electronics,Electronics Cat,Electronics Sub,Premium,RP,Local,172,4,1.57,13,Shanghai,Amaraa,Kenji,Catherine,Luna,Soren,Fern,William
+1070,Dummy Article 1070,Test 1,V-53,Garden,Garden Cat,Garden Sub,Premium,RP,Indent,175,4,0.74,4,Mumbai,Arlo,Nova,Catherine,Luna,Zuri,Mila,William
+1071,Dummy Article 1071,Test 1,V-20,Play,Play Cat,Play Sub,Core,RP,Indent,176,4,1.55,10,Mumbai,Arlo,Willow,Jasper,Eliana,Julian,Fern,River
+1072,Dummy Article 1072,Zeta Mfg,V-16,Garden,Garden Cat,Garden Sub,Value,RP,Local,171,4,0.46,7,Local DC,Amaraa,Kenji,Kai,Luna,Soren,Alessandro,Saffron
+1073,Dummy Article 1073,Test 1,V-70,Electronics,Electronics Cat,Electronics Sub,Premium,RP,Local,38,4,1.88,4,Local DC,Amaraa,Theodore,Kai,Eliana,Zuri,Margaret,Saffron
+1074,Dummy Article 1074,Test 1,V-38,Home,Home Cat,Home Sub,Core,RP,Indent,178,4,0.78,10,Shanghai,Amaraa,Theodore,Jasper,Mateo,Orion,Margaret,Saffron
+1075,Dummy Article 1075,Test 1,V-34,Home,Home Cat,Home Sub,Core,RP,Indent,178,4,0.55,7,Mumbai,Elizabeth,Kenji,Kai,Luna,Julian,Mila,River
+1076,Dummy Article 1076,Global Imp,V-89,Clothing,Clothing Cat,Clothing Sub,Core,RP,Indent,171,4,1.03,10,Local DC,Arlo,Willow,Freya,Mateo,Julian,Mila,Ezra
+1077,Dummy Article 1077,Alpha Sourcing,V-58,Play,Play Cat,Play Sub,Premium,RP,Indent,174,4,1.31,4,Shanghai,Arlo,Willow,Catherine,Luna,Orion,Mila,Ezra
+1078,Dummy Article 1078,Alpha Sourcing,V-69,Home,Home Cat,Home Sub,Value,RP,Indent,174,4,0.71,7,Mumbai,Arlo,Theodore,Freya,Arthur,Zuri,Alessandro,Ezra
+1079,Dummy Article 1079,Zeta Mfg,V-48,Clothing,Clothing Cat,Clothing Sub,Premium,RP,Local,178,4,0.4,13,Ho Chi Minh,Rowan,Kenji,Catherine,Eliana,Julian,Fern,River
+1080,Dummy Article 1080,Test 1,V-91,Clothing,Clothing Cat,Clothing Sub,Premium,RP,Local,173,4,1.93,14,Shanghai,Arlo,Willow,Kai,Eliana,Soren,Fern,River
+1081,Dummy Article 1081,Zeta Mfg,V-55,Garden,Garden Cat,Garden Sub,Core,RP,Indent,171,4,1.06,7,Local DC,Amaraa,Kenji,Catherine,Luna,Soren,Alessandro,Ezra
+1082,Dummy Article 1082,Global Imp,V-64,Home,Home Cat,Home Sub,Value,RP,Local,178,4,1.2,12,Shanghai,Rowan,Theodore,Jasper,Arthur,Orion,Mila,Saffron
+1083,Dummy Article 1083,Test 1,V-45,Home,Home Cat,Home Sub,Value,RP,Indent,173,4,0.79,9,Shanghai,Rowan,Nova,Kai,Eliana,Orion,Alessandro,Saffron
+1084,Dummy Article 1084,Test 1,V-47,Home,Home Cat,Home Sub,Premium,RP,Indent,177,4,0.54,11,Shanghai,Arlo,Nova,Freya,Mateo,Orion,Margaret,River
+1085,Dummy Article 1085,Global Imp,V-67,Electronics,Electronics Cat,Electronics Sub,Premium,RP,Indent,173,4,1.63,10,Mumbai,Arlo,Willow,Jasper,Luna,Soren,Margaret,Ezra
+1086,Dummy Article 1086,Acme Corp,V-61,Clothing,Clothing Cat,Clothing Sub,Value,RP,Indent,177,4,0.18,4,Shanghai,Amaraa,Willow,Kai,Luna,Orion,Fern,Ezra
+1087,Dummy Article 1087,Alpha Sourcing,V-18,Clothing,Clothing Cat,Clothing Sub,Premium,RP,Local,176,4,0.7,7,Ho Chi Minh,Amaraa,Nova,Kai,Eliana,Zuri,Alessandro,Saffron
+1088,Dummy Article 1088,Test 1,V-38,Clothing,Clothing Cat,Clothing Sub,Value,RP,Local,176,4,1.9,11,Shanghai,Elizabeth,Kenji,Freya,Luna,Soren,Mila,River
+1089,Dummy Article 1089,Alpha Sourcing,V-48,Electronics,Electronics Cat,Electronics Sub,Value,RP,Local,173,4,1.69,11,Shanghai,Amaraa,Nova,Kai,Eliana,Zuri,Alessandro,Ezra
+1090,Dummy Article 1090,Acme Corp,V-10,Play,Play Cat,Play Sub,Value,RP,Indent,173,4,0.42,11,Local DC,Rowan,Nova,Jasper,Eliana,Soren,Mila,River
+1091,Dummy Article 1091,Test 1,V-72,Play,Play Cat,Play Sub,Core,SN,Local,171,4,0.51,6,Mumbai,Elizabeth,Theodore,Freya,Mateo,Zuri,Margaret,Saffron
+1092,Dummy Article 1092,Acme Corp,V-55,Home,Home Cat,Home Sub,Premium,SN,Indent,178,4,0.51,7,Shanghai,Arlo,Willow,Freya,Mateo,Julian,Fern,Saffron
+1093,Dummy Article 1093,Test 1,V-60,Garden,Garden Cat,Garden Sub,Premium,SN,Local,178,4,1.29,12,Mumbai,Elizabeth,Theodore,Catherine,Mateo,Orion,Alessandro,River
+1094,Dummy Article 1094,Alpha Sourcing,V-39,Home,Home Cat,Home Sub,Core,SN,Indent,14,4,0.71,5,Ho Chi Minh,Rowan,Theodore,Kai,Luna,Julian,Alessandro,Ezra
+1095,Dummy Article 1095,Zeta Mfg,V-38,Play,Play Cat,Play Sub,Core,SN,Indent,129,4,0.26,8,Shanghai,Rowan,Nova,Catherine,Luna,Soren,Alessandro,Ezra
+1096,Dummy Article 1096,Zeta Mfg,V-31,Home,Home Cat,Home Sub,Core,SR,Indent,130,3,1.67,5,Local DC,Arlo,Kenji,Freya,Eliana,Zuri,Margaret,River
+1097,Dummy Article 1097,Zeta Mfg,V-81,Garden,Garden Cat,Garden Sub,Premium,SR,Indent,66,4,0.42,8,Local DC,Amaraa,Kenji,Jasper,Arthur,Zuri,Alessandro,Ezra
+1098,Dummy Article 1098,Global Imp,V-62,Garden,Garden Cat,Garden Sub,Value,SR,Indent,170,4,1.57,11,Local DC,Amaraa,Kenji,Freya,Mateo,Orion,Mila,Ezra
+1099,Dummy Article 1099,Zeta Mfg,V-57,Garden,Garden Cat,Garden Sub,Premium,SR,Indent,114,4,0.98,5,Shanghai,Amaraa,Theodore,Jasper,Eliana,Zuri,Fern,River
